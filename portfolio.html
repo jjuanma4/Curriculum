@@ -28,7 +28,7 @@
     <nav aria-label="Principal"><ul class="sidebar__nav"><li><a href="index.html">Inicio</a></li><li><a href="sobremi.html">Sobre mí</a></li><li><a href="curriculum.html">Currículum</a></li><li><a href="portfolio.html" aria-current="page">Portfolio</a></li><li><a href="contacto.html">Contacto</a></li></ul></nav>
     <ul class="sidebar__redes">
       <li><a href="https://github.com/jjuanma4" target="_blank" rel="noopener">GitHub</a></li>
-      <li><a href="https://www.linkedin.com/in/TU-USUARIO/" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://www.linkedin.com/in/juan-manuel-cuadrado-mu%C3%B1iz-395b6138a/" target="_blank" rel="noopener">LinkedIn</a></li>
       <li><a href="mailto:juanmacm2007@gmail.com">juanmacm2007@gmail.com</a></li>
     </ul>
   </div>
@@ -36,9 +36,25 @@
 <main id="contenido" class="contenido">
 
 <h1>Portfolio</h1>
-<p class="lead">Aquí publicaré los proyectos que haga durante el ciclo de DAM.</p>
+<p class="lead">Proyectos que he hecho durante el ciclo de DAM. Iré añadiendo más a medida que los termine.</p>
 <div id="portfolio-filtros" class="filtros" role="group" aria-label="Filtrar proyectos por tipo" hidden><button type="button" data-filtro="todos" aria-pressed="true">Todos</button><button type="button" data-filtro="android" aria-pressed="false">Android</button><button type="button" data-filtro="web" aria-pressed="false">Web</button><button type="button" data-filtro="escritorio" aria-pressed="false">Escritorio</button><button type="button" data-filtro="backend" aria-pressed="false">Backend</button><button type="button" data-filtro="juegos" aria-pressed="false">Juegos</button><button type="button" data-filtro="apuntes" aria-pressed="false">Apuntes</button></div>
 <div id="proyectos-grid" class="proyectos-grid">
+<article class="proyecto-card" data-tipo="web">
+  <div class="proyecto-card__cuerpo">
+    <p class="proyecto-card__tipo">Web</p>
+    <h2><a href="https://jjuanma4.github.io/portfolio/">Portfolio de una página</a></h2>
+    <p>Web personal de una sola página con modo claro y oscuro que recuerda la elección del usuario, menú fijo y diseño adaptado a móvil.</p>
+    <ul class="etiquetas"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>GitHub Pages</li></ul>
+  </div>
+</article>
+<article class="proyecto-card" data-tipo="web">
+  <div class="proyecto-card__cuerpo">
+    <p class="proyecto-card__tipo">Web</p>
+    <h2><a href="https://github.com/jjuanma4/Curriculum">Currículum web</a></h2>
+    <p>Esta web: varias páginas con menú lateral, menú desplegable en móvil, filtros de proyectos y CV descargable en PDF.</p>
+    <ul class="etiquetas"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Accesibilidad</li></ul>
+  </div>
+</article>
 <!-- PLANTILLA DE TARJETA: copia este bloque aquí dentro y cambia los datos.
      data-tipo: android, web, escritorio, backend, juegos o apuntes
 <article class="proyecto-card" data-tipo="web">

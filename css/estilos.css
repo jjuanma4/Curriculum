@@ -23,6 +23,7 @@ a{text-underline-offset:.2em}
 .campo-punto{fill:var(--oro);animation:aparecer .6s 1.8s both}
 @keyframes trazar{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 @keyframes aparecer{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){.campo-linea,.campo-punto{animation:none}}
 .acciones{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
 .hero .acciones{margin-top:0}
 .boton{display:inline-block;padding:.75rem 1.4rem;border:2px solid var(--campo);border-radius:4px;background:var(--campo);color:var(--tiza);font-weight:700;text-decoration:none}
